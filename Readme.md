@@ -1,4 +1,4 @@
-# Taller Alvarez Completed - PySpark Banking Classification Workshop
+# Taller Alvarez- PySpark Banking Classification Workshop
 
 ## Overview
 
